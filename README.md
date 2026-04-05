@@ -1,3 +1,5 @@
+⚡ Engineered by Kiliandiama | The Diama Protocol [10/10] | All rights reserved.
+
 🧠 Sovereign Mental Core — Neuro-Dynamic Resilience Simulation (10/10)
 🚀 Overview
 
